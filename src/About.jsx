@@ -3,7 +3,7 @@ export default function About() {
     <section style={{ padding: "20px" }}>
       <h2>About Me</h2>
       <p>
-       I am Muhammed Febin, a passionate learner currently pursuing Full Stack Web Development. I enjoy building modern, interactive websites and exploring new technologies that enhance user experiences. My goal is to become a skilled developer capable of creating real-world applications. I am constantly improving my knowledge and pushing myself to grow through hands-on projects.
+       Hi, I'm Fayd, a passionate learner currently exploring the world of web development. I'm building my skills in JavaScript, React, and modern web technologies as part of my coding journey. I enjoy solving problems, creating clean UI experiences, and understanding how things work behind the scenes. Right now, I'm focused on improving my projects and becoming a more confident developer. I'm excited to keep learning and growing every day.
       </p>
     </section>
   );
