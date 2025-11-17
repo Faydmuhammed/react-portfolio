@@ -5,8 +5,8 @@ This website showcases my **profile, hobbies, skills, and interests** in a singl
 
 
 ## Links
-- **GitHub Repository:** [(https://github.com/muhammed-febin/personal-portfolio.git)]
-- **Live Website:** [https://personal-portfolio-seven-flax-64.vercel.app/]
+- **GitHub Repository:** []
+- **Live Website:** []
 
 ## Features
 - **Header Section:** Displays full name and a short introduction.  
